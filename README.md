@@ -1,5 +1,7 @@
 # 📅 calendar_RPI - Affichage du calendrier Outlook sur Raspberry Pi
 
+> **DÉCOMMISSIONNÉ le 20 décembre 2026.** Code gardé pour mémoire, plus maintenu : ses dépendances ont des failles connues.
+
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge)
 ![Selenium](https://img.shields.io/badge/Selenium-4%2B-43B02A?style=for-the-badge)
 ![RaspberryPi](https://img.shields.io/badge/Raspberry_Pi-4%2B-C51A4A?style=for-the-badge)
