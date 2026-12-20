@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge)
 ![Selenium](https://img.shields.io/badge/Selenium-4%2B-43B02A?style=for-the-badge)
 ![RaspberryPi](https://img.shields.io/badge/Raspberry_Pi-4%2B-C51A4A?style=for-the-badge)
-![Licence](https://img.shields.io/badge/Licence-MIT-green?style=for-the-badge)
+![Licence](https://img.shields.io/badge/Licence-GPLv3-green?style=for-the-badge)
 
 Script Python affichant automatiquement le calendrier Outlook (Office 365) en plein écran sur un Raspberry Pi. Ouvre un navigateur Chromium en mode kiosk, se connecte automatiquement au compte Microsoft et affiche la vue semaine de travail en continu.
 
@@ -109,4 +109,4 @@ Ajouter au fichier `~/.config/lxsession/LXDE-pi/autostart` :
 
 ## Licence
 
-MIT © Axolotty
+[GPL-3.0](LICENSE)
